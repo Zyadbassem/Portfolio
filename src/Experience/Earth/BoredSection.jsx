@@ -8,7 +8,7 @@ export default function BoredSection({ position = [0, 0, 0] }) {
         <span>You don't have time?</span>
         <a
           className="btn btn--yellow"
-          href="https://drive.google.com/file/d/1LJAZ9iIG2jujMWyCnjb2jFcXHnmiVSkB/view?usp=sharing"
+          href="https://drive.google.com/file/d/1lGFGOcAnqii94xrj6baE63g_v6AWhKbP/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
         >
