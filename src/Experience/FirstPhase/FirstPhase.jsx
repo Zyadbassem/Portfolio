@@ -6,13 +6,13 @@ const ring = (logos) => logos.map((logo, i) => ({ logo, radius: 2, offset: i * 1
 
 const PROJECTS = [
   {
-    projectName: "Solar System",
+    projectName: "Insurance Predictor",
     projectDescription:
-      "First project I made using three js library. Simple but cool.  learnt three js basics with this project. Planets movement is based on realistic movements (closer to the sun moves faster)",
-    projectImage: "solarSystem.webp",
-    projectLink: "https://solarsysytembyzyad.vercel.app/",
+      "A machine learning app that predicts medical insurance costs from personal health and demographic information.",
+    projectImage: "medicalInsurance.png",
+    projectLink: "",
     planet: "moon",
-    skills: ring(["csslogo", "jslogo", "threelogo", "htmllogo"]),
+    skills: ring(["numpylogo", "pythonlogo", "pandaslogo"]),
   },
   {
     projectName: "Porsche 911",

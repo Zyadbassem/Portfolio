@@ -31,18 +31,24 @@ function Project({
     m.scale.set(s, s * wob + Math.sin(clock.elapsedTime * 1.4) * 0.012, s);
   });
 
-  const open = () => window.open(projectLink, "_blank", "noopener,noreferrer");
+  const open = () => {
+    if (projectLink) window.open(projectLink, "_blank", "noopener,noreferrer");
+  };
+  const CardTag = projectLink ? "a" : "div";
+  const cardProps = projectLink
+    ? { href: projectLink, target: "_blank", rel: "noopener noreferrer" }
+    : {};
 
   return (
     <group position={position}>
       <Tag position={[0, 3.4, 0]} factor={10}>
-        <a className="card" href={projectLink} target="_blank" rel="noopener noreferrer">
+        <CardTag className="card" {...cardProps}>
           <div className="card__head">
             <img src={asset(`project_assets/${projectImage}`)} alt="" loading="lazy" decoding="async" />
             <h3>{projectName}</h3>
           </div>
           <p>{projectDescription}</p>
-        </a>
+        </CardTag>
       </Tag>
       <mesh
         ref={planetRef}
